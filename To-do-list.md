@@ -7,4 +7,4 @@
 - [x] Theory
 - [X] Problems given on the [tutorial link](https://codeforces.com/blog/entry/63823)
 - [X] Problem [Z](https://atcoder.jp/contests/dp/tasks/dp_z) of AtCoder Educational DP Contest
-- [ ] Li Chao Tree
+- [ ] [Li Chao Tree](https://cp-algorithms.com/geometry/convex_hull_trick.html)
