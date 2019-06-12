@@ -5,6 +5,6 @@
 
 #### Convex Hull Trick
 - [x] Theory
-- [ ] Problems given on the [tutorial link](https://codeforces.com/blog/entry/63823)
+- [X] Problems given on the [tutorial link](https://codeforces.com/blog/entry/63823)
+- [X] Problem [Z](https://atcoder.jp/contests/dp/tasks/dp_z) of AtCoder Educational DP Contest
 - [ ] Li Chao Tree
-- [ ] Problem [Z](https://atcoder.jp/contests/dp/tasks/dp_z) of AtCoder Educational DP Contest
