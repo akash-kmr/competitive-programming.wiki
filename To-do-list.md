@@ -8,3 +8,9 @@
 - [X] Problems given on the [tutorial link](https://codeforces.com/blog/entry/63823)
 - [X] Problem [Z](https://atcoder.jp/contests/dp/tasks/dp_z) of AtCoder Educational DP Contest
 - [ ] [Li Chao Tree](https://cp-algorithms.com/geometry/convex_hull_trick.html)
+
+#### Bitmask + DP
+- [x] Theory [link](https://codeforces.com/blog/entry/45223)
+- [ ] Practice [link](https://codeforces.com/blog/entry/45223)
+- [ ] Problem [Subset](https://www.hackerrank.com/contests/countercode/challenges/subset)
+- [ ] Problem [MONSTER](https://www.codechef.com/problems/MONSTER)
