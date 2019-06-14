@@ -9,6 +9,10 @@
 - [X] Problem [Z](https://atcoder.jp/contests/dp/tasks/dp_z) of AtCoder Educational DP Contest
 - [ ] [Li Chao Tree](https://cp-algorithms.com/geometry/convex_hull_trick.html)
 
+#### Möbius Inversion
+- [ ] Theory
+- [ ] Problems
+
 #### Bitmask + DP
 - [x] Theory [link](https://codeforces.com/blog/entry/45223)
 - [ ] Practice [link](https://codeforces.com/blog/entry/45223)
