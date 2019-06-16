@@ -16,5 +16,5 @@
 #### Bitmask + DP
 - [x] Theory [link](https://codeforces.com/blog/entry/45223)
 - [ ] Practice [link](https://codeforces.com/blog/entry/45223)
-- [ ] Problem [Subset](https://www.hackerrank.com/contests/countercode/challenges/subset)
+- [ ] Problem [Bitset](https://www.hackerrank.com/contests/countercode/challenges/bitset)
 - [ ] Problem [MONSTER](https://www.codechef.com/problems/MONSTER)
