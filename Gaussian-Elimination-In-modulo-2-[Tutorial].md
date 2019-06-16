@@ -1,5 +1,5 @@
 We will tackle the given problem:
-[XMAS](https://www.spoj.com/problems/XMAS/)
+[XMAX](https://www.spoj.com/problems/XMAX/)
 
 ```
 using ll = long long;
