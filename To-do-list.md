@@ -1,5 +1,5 @@
 #### Gaussian Elimination in modulo field
-- [ ] Gaussian Elimination
+- [x] Gaussian Elimination
 - [ ] Problem [XORCMPNT](https://www.codechef.com/problems/XORCMPNT)
 - [ ] Practice to master the theorem
 
